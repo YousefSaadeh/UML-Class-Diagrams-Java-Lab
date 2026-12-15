@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650">
+  <defs>
+    <style>
+      .box { fill: #ffffff; stroke: #263445; stroke-width: 2.2; }
+      .head { fill: #eaf0f6; stroke: #263445; stroke-width: 2.2; }
+      .title { font: bold 25px Arial, sans-serif; fill: #142333; }
+      .body { font: 20px Arial, sans-serif; fill: #182635; }
+      .note { font: 17px Arial, sans-serif; fill: #465568; }
+      .rel { stroke: #263445; stroke-width: 2.5; fill: none; }
+    </style>
+  </defs>
+  <rect width="1100" height="650" fill="#f7f9fc"/>
+  <text x="550" y="55" text-anchor="middle" class="title" font-size="30">Exercise 6 — Reverse-Engineered UML Class Diagram</text>
+  <rect x="390" y="125" width="320" height="225" rx="8" class="box"/>
+  <rect x="390" y="125" width="320" height="58" rx="8" class="head"/>
+  <path d="M390 183 H710" class="rel"/>
+  <text x="550" y="163" text-anchor="middle" class="title">Course</text>
+  <text x="415" y="224" class="body">- teacher: Teacher</text>
+  <text x="415" y="260" class="body">- students: List&lt;Student&gt;</text>
+  <path d="M390 282 H710" class="rel"/>
+  <text x="415" y="318" class="body">+ Course(code: String)</text>
+  <rect x="60" y="445" width="260" height="125" rx="8" class="box"/>
+  <rect x="60" y="445" width="260" height="54" rx="8" class="head"/>
+  <path d="M60 499 H320" class="rel"/>
+  <text x="190" y="480" text-anchor="middle" class="title">Teacher</text>
+  <text x="190" y="540" text-anchor="middle" class="note">Supporting class</text>
+  <rect x="780" y="445" width="260" height="125" rx="8" class="box"/>
+  <rect x="780" y="445" width="260" height="54" rx="8" class="head"/>
+  <path d="M780 499 H1040" class="rel"/>
+  <text x="910" y="480" text-anchor="middle" class="title">Student</text>
+  <text x="910" y="540" text-anchor="middle" class="note">Supporting class</text>
+  <path d="M445 350 L260 445" class="rel"/>
+  <polygon points="445,350 457,356 449,369 437,363" fill="#263445" stroke="#263445" stroke-width="1.5"/>
+  <text x="300" y="390" class="note">composition</text>
+  <text x="275" y="431" class="note">1</text>
+  <path d="M655 350 L840 445" class="rel"/>
+  <polygon points="655,350 667,356 659,369 647,363" fill="#f7f9fc" stroke="#263445" stroke-width="2"/>
+  <text x="740" y="390" class="note">aggregation</text>
+  <text x="850" y="431" class="note">0..*</text>
+  <text x="550" y="615" text-anchor="middle" class="note">Private members use “−”; the constructor uses “+”. Filled diamond = composition; hollow diamond = aggregation.</text>
+</svg>
