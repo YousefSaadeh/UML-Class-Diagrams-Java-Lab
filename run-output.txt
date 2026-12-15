@@ -1,0 +1,13 @@
+=== UML Class Diagrams to Java Lab ===
+"Clean Code" reserved for member M-2023-01.
+"Clean Code" checked out by member M-2023-01.
+"Clean Code" has been returned.
+Library: City Library
+Items in catalog: 3
+Members in library: 1
+Book loan period: 28 days
+DVD loan period: 7 days
+Magazine loan period: 14 days
+Member still exists after Library reference is removed: Jamie Lee
+Catalog owns its Shelf internally (composition).
+Course example created for UML reverse engineering: true
