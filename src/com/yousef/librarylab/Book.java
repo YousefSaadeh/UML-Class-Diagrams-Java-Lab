@@ -1,6 +1,5 @@
 package com.yousef.librarylab;
 
-/** A book is a LibraryItem and supports lending and reservations. */
 public class Book extends LibraryItem implements Lendable, Reservable {
     private final String author;
     private boolean onLoan;
@@ -11,14 +10,8 @@ public class Book extends LibraryItem implements Lendable, Reservable {
         this.author = author;
     }
 
-    public String getAuthor() {
-        return author;
-    }
-
-    @Override
-    public int getLoanDays() {
-        return 28;
-    }
+    public String getAuthor() { return author; }
+    @Override public int getLoanDays() { return 28; }
 
     @Override
     public void checkOut(String memberId) {
@@ -38,11 +31,6 @@ public class Book extends LibraryItem implements Lendable, Reservable {
         System.out.println("\"" + getTitle() + "\" reserved for member " + memberId + ".");
     }
 
-    public boolean isOnLoan() {
-        return onLoan;
-    }
-
-    public String getReservedBy() {
-        return reservedBy;
-    }
+    public boolean isOnLoan() { return onLoan; }
+    public String getReservedBy() { return reservedBy; }
 }

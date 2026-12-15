@@ -1,9 +1,6 @@
-# Java build output
 out/
 bin/
 *.class
-
-# IDE metadata
 .idea/
 .vscode/
 *.iml

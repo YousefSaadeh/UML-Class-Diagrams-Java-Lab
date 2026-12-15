@@ -1,6 +1,5 @@
 package com.yousef.librarylab;
 
-/** A DVD inherits the common item data but does not implement Lendable here. */
 public class DVD extends LibraryItem {
     private final int runtimeMin;
 
@@ -9,12 +8,6 @@ public class DVD extends LibraryItem {
         this.runtimeMin = runtimeMin;
     }
 
-    public int getRuntimeMin() {
-        return runtimeMin;
-    }
-
-    @Override
-    public int getLoanDays() {
-        return 7;
-    }
+    public int getRuntimeMin() { return runtimeMin; }
+    @Override public int getLoanDays() { return 7; }
 }
